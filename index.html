@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de" data-offen>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0c0f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<title>Chartizard</title>
+<meta name="apple-mobile-web-app-title" content="Chartizard">
+<link rel="apple-touch-icon" href="static/icon-180.png">
+<link rel="manifest" href="static/manifest.json">
+<link rel="icon" href="static/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="static/app.css">
+</head>
+<body>
+<nav id="menue" aria-label="Bereiche">
+  <a href="#entdecken" data-seite="entdecken"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg>Entdecken</a>
+  <a href="#sets" data-seite="sets"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="11" height="14" rx="2"/><path d="M9 3h9a2 2 0 0 1 2 2v12"/></svg>Sets</a>
+  <a href="#markt" data-seite="markt"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-7 4 4 8-9"/></svg>Markt</a>
+  <a href="#gemerkt" data-seite="gemerkt"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9a4 4 0 0 1 8-1.5A4 4 0 0 1 20 9c0 6-8 11-8 11z"/></svg>Gemerkt</a>
+  <a href="#sealed" data-seite="sealed"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l8-4 8 4v9l-8 4-8-4zM4 8l8 4 8-4M12 12v9"/></svg>Sealed</a>
+  <button type="button" id="fassung">Version 2.6.0</button>
+</nav>
+<main id="inhalt" tabindex="-1"></main>
+<dialog id="fenster" aria-labelledby="fensterTitel"></dialog>
+<div id="meldung" role="status" aria-live="polite"></div>
+<script src="static/diagramm.js"></script>
+<script src="static/filter.js"></script>
+<script src="static/rechner.js"></script>
+<script src="static/app.js"></script>
+</body>
+</html>
